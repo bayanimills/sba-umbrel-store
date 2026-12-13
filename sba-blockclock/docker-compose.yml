@@ -13,7 +13,7 @@ services:
       PROXY_AUTH_WHITELIST: "/agent/*,/openapi.json"
 
   web:
-    image: ghcr.io/bayanimills/blockclock-connect:0.6.1@sha256:33bb3b7e9a57268122755e0db8db6973ca21d5f237dcc19974cde8e3b504feec
+    image: ghcr.io/bayanimills/blockclock-connect:0.6.2@sha256:931060290af5a7c896f6832b62d35bf389dba2a1e6a7f3708ca52f19d4be1f59
     user: "1000:1000"
     restart: on-failure
     init: true
